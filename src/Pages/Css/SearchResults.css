@@ -1,0 +1,58 @@
+.search-results {
+    padding: 20px 170px;
+    min-height: 60vh;
+}
+
+.search-results-header {
+    margin-bottom: 40px;
+}
+
+.search-results-header h1 {
+    font-size: 32px;
+    color: #171717;
+    margin-bottom: 10px;
+}
+
+.search-results-header p {
+    font-size: 18px;
+    color: #626262;
+}
+
+.search-results-products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 80px;
+    column-gap: 30px;
+}
+
+.search-no-results {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.search-no-results p {
+    font-size: 18px;
+    color: #626262;
+    margin-bottom: 30px;
+}
+
+.search-categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.search-categories a {
+    padding: 15px 40px;
+    background: #FF4141;
+    color: white;
+    text-decoration: none;
+    border-radius: 75px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.search-categories a:hover {
+    background: #e03636;
+}
